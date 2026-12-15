@@ -1,0 +1,8 @@
+# Optional advanced RAG stack (install only when needed)
+langchain>=0.3.8
+langgraph>=0.2.45
+langsmith>=0.1.140
+chromadb>=0.5.18
+sentence-transformers>=3.3.1
+rank-bm25>=0.2.2
+
